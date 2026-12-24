@@ -1,0 +1,11 @@
+.git
+*.vo
+*.vok
+*.vos
+*.glob
+*.aux
+Makefile
+Makefile.conf
+.Makefile.d
+_CoqProject.all
+*.log

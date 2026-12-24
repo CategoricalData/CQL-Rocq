@@ -1,0 +1,19 @@
+# The headline statements of the Sigma, Delta, Pi slice: "Spec file, name".
+delta_functor delta_functor_id
+delta_functor delta_functor_comp
+sigma_functor sigma_functor_id
+sigma_functor sigma_functor_id_defined
+sigma_functor sigma_functor_comp
+sigma_functor sigma_functor_comp_defined
+sd_valid sd_unit_valid
+sd_valid sd_counit_valid
+sd_natural_lits sd_unit_natural_lits
+sd_natural_lits sd_counit_natural_lits
+sd_triangles sd_triangle_left
+sd_triangles sd_triangle_right
+sd_universal sd_universal_from_sigma
+sd_universal sd_universal_from_delta
+sd_universal sd_universal
+pi_functor pi_functor_id
+pi_functor pi_functor_comp
+pi_universal_nodup pi_universal_nodup
